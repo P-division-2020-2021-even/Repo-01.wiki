@@ -35,8 +35,8 @@
 |4|Less Weighted|
 |5|It should have metallic borders|
 
-|Problem Definition 1.1:- Design a smart locker, which should be lesser in weight, have metallic borders, should be portable, reliable, and user-friendly in nature.|
-|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|Problem Definition 1.1:- Design a smart locker, which should have high safety, should be portable, reliable, and user-friendly in nature.|
+|-----------------------------------------------------------------------------------------------------------------------------------------|
 
 
 ### Identify Constraints
@@ -49,8 +49,8 @@
 |4|it should allow a maximum of 5 wrong attempts|
 |5|Cost should be less than Rs.5000|
 
-|Problem Definition 1.2:- Design a smart locker, which should be lesser in weight, have metallic borders, should be portable, reliable, and user-friendly in nature. The machine should have a volume of 1ft x 1ft x 1ft, it should have one level of security system, the battery should last at least 3hrs, it should allow a maximum of 5 wrong attempts, and the cost of the machine should not cross Rs.5000.|
-|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|Problem Definition 1.2:- Design a smart locker, which should have high safety, should be portable, reliable, and user-friendly in nature. The machine should have a volume of 1ft x 1ft x 1ft, it should have one level of security system, the battery should last at least 3hrs, it should allow a maximum of 5 wrong attempts, and the cost of the machine should not cross Rs.5000.|
+|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 
 
 ### Identify Functions
@@ -63,5 +63,5 @@
 |4|It should work on battery|
 |5|It should have an indication system for low battery and wrong password|
 
-|Problem Definition 1.3:- Design a smart locker, which should be lesser in weight, have metallic borders, should be portable, reliable, and user-friendly in nature. The machine should have a volume of 1ft x 1ft x 1ft, it should have one level of security system, the battery should last at least 3hrs, it should allow a maximum of 5 wrong attempts, and the cost of the machine should not cross Rs.5000. It should have a numeric keypad, should have activation/deactivation option, it should run on battery and have an indication system for low battery and wrong password.|
-|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|Problem Definition 1.3:- Design a smart locker, which should have high safety, should be portable, reliable, and user-friendly in nature. The machine should have a volume of 1ft x 1ft x 1ft, it should have one level of security system, the battery should last at least 3hrs, it should allow a maximum of 5 wrong attempts, and the cost of the machine should not cross Rs.5000. It should have automatic opening and closing of the door, The authentication of lock should have a numeric keypad, should have an activation/deactivation option, and have an indication system.|
+|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
