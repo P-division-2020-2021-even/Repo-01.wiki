@@ -1,7 +1,7 @@
 # Design Team Information
 * Need statement: **"Smart Locker"**
 * Designers: **Shubham Kumar, Saurav Kumar, Priyam Karn, Vibhuti Raj**
-* Clients:
+* Clients: **KLE Technological University**
 * Users: **Customers**
 
 
@@ -32,8 +32,7 @@
 |1| User-friendly |
 |2|Portable|
 |3|Reliable|
-|4|Less Weighted|
-|5|It should have metallic borders|
+|4|Safe|
 
 |Problem Definition 1.1:- Design a smart locker, which should have high safety, should be portable, reliable, and user-friendly in nature.|
 |-----------------------------------------------------------------------------------------------------------------------------------------|
@@ -57,11 +56,11 @@
 -Identified Functions:-
 |Sl.No|Functions|
 |-----|---------|
-|1|It should have a number lock|
+|1|It should have an automatic door closing and opening|
 |2|It should have a numeric keypad|
 |3|It should have activation/deactivation option|
-|4|It should work on battery|
-|5|It should have an indication system for low battery and wrong password|
+|4|It should have an indication system|
+
 
 |Problem Definition 1.3:- Design a smart locker, which should have high safety, should be portable, reliable, and user-friendly in nature. The machine should have a volume of 1ft x 1ft x 1ft, it should have one level of security system, the battery should last at least 3hrs, it should allow a maximum of 5 wrong attempts, and the cost of the machine should not cross Rs.5000. It should have automatic opening and closing of the door, The authentication of lock should have a numeric keypad, should have an activation/deactivation option, and have an indication system.|
 |---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
