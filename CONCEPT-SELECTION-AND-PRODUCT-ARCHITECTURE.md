@@ -52,5 +52,5 @@
 
 
 **Selected Design**
-[[
+[[https://i.postimg.cc/sgnYhtY8/IMG-20210616-WA0046.jpg]]
 
