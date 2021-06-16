@@ -1,6 +1,6 @@
 # Smart Lockers
 ## Need Statement
--**To make a smart locker to store valuable items like jewelry, documents etc**
+-**To make a smart locker to store valuable items like jewellery, documents etc**
 ## Introduction
 1. **Smart Lockers are an innovative combination of flexible workspace storage and the latest connected technology.**
 1. **They provide advanced storage solutions that offer 24/7 manageable access.**
