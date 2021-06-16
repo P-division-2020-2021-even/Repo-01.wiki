@@ -17,3 +17,9 @@
 |6|Battery Indicator|lcd display![](https://hackster.imgix.net/uploads/attachments/665769/iic-i2c-1602-font-b-lcd-b-font-display-module-green-screen-for-font-b-arduino_6cUs6JT40z.jpg?auto=compress%2Cformat&w=900&h=675&fit=min)|led display![](https://5.imimg.com/data5/BN/FL/MY-1819667/p10-rgb-led-screen-500x500.jpg)|buzzer![](https://5.imimg.com/data5/EG/RE/LU/SELLER-24732436/ac-dc-buzzer-500x500.jpg)|speaker![](https://images-na.ssl-images-amazon.com/images/I/61KXdJ6duoL._AC_SL1500_.jpg)|
 |7|Numeric keypad|flat panel membrane![](https://www.ruggedized-keyboard.com/photo/pl5078755-flat_scrachproof_industrial_membrane_keyboard_with_trackball_and_functional_keys.jpg)|mechanical![](https://i.ytimg.com/vi/3FJPGpwyzOA/maxresdefault.jpg)|Full travel membrane|
 |8|battery|zinc carbon battery![](https://www.velamp.com/3507-large_default/r20-d-1-5v-zinc-carbon-battery-blister-of-2-pieces.jpg)|lithium battery![](https://cdn.sparkfun.com//assets/parts/1/1/4/0/1/13813-01.jpg)|alkaline battery![](http://www.upsbatterycenter.com/blog/wp-content/uploads/2014/05/alkaline.jpg)|
+
+
+
+**Design 1**
+
+[[https://postimg.cc/mPH1xp6N]]
