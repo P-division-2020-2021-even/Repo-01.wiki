@@ -38,8 +38,8 @@
 |------|---------|-----|---------------------------|
 |3|safety|7|can be easily exploited|
 | |easy to use|9|easy to handle|
-| |cost|7|use of over priced resource|
-| |use of standard part|9|quality of material is good|
+| |cost|7|use of overpriced resource|
+| |use of standard part|9|quality of the material is good|
 | |portability|7|circuit distribution|
 
 |Design|objective|score|justification for the score|
@@ -48,5 +48,9 @@
 | |easy to use|9|easy to handle|
 | |cost|9|cost efficient|
 | |use of standard part|6|not many good parts used|
-| |portability|8|equally portable
+| |portability|8|equally portable|
+
+
+**Selected Design**
+[[
 
