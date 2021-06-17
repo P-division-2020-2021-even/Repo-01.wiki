@@ -3,7 +3,7 @@ Welcome to the Repo-01 wiki!
 
 # Smart Lockers
 ## P Division
-## Team 5
+## Team 1
 
 ## **Team Information:-**
 |Sl.No|Name|USN|Email Id|Contact No|
