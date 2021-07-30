@@ -1,4 +1,4 @@
-# C) Flow Chart
+
 ## Verification & Indication Unit
 [[https://i.postimg.cc/QC6gqvHT/Verification-Indication.jpg]]
 
