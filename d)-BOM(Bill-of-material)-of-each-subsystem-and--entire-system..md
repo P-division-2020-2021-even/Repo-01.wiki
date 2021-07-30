@@ -1,4 +1,4 @@
-# D) Bill Of Material
+
 |Sl.No|Equipment Name|Material with which the part is made of|Description about parts|Quantity|
 |-----|--------------|---------------------------------------|-----------------------|--------|
 |1|Sheets|MDF Sheets|Affordable, hard and easier to supply|6|
